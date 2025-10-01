@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="300" height="200" fill="#000000"/>
+  
+  <!-- Many similar blues -->
+  <circle cx="50" cy="50" r="20" fill="#0000FF"/>
+  <circle cx="80" cy="50" r="15" fill="#0000FE"/>  <!-- Very similar to pure blue -->
+  <circle cx="110" cy="50" r="15" fill="#0001FF"/>  <!-- Very similar to pure blue -->
+  <circle cx="140" cy="50" r="15" fill="#0303FF"/>  <!-- Similar to pure blue -->
+  
+  <!-- Many similar greens -->
+  <rect x="50" y="80" width="30" height="30" fill="#00FF00"/>
+  <rect x="90" y="80" width="25" height="25" fill="#00FE00"/>  <!-- Very similar -->
+  <rect x="125" y="80" width="25" height="25" fill="#01FF01"/>  <!-- Very similar -->
+  <rect x="160" y="80" width="25" height="25" fill="#03FF03"/>  <!-- Similar -->
+  
+  <!-- Various grays -->
+  <polygon points="50,130 80,130 65,160" fill="#808080"/>
+  <polygon points="90,130 120,130 105,160" fill="#7F7F7F"/>  <!-- Very similar gray -->
+  <polygon points="130,130 160,130 145,160" fill="#818181"/>  <!-- Very similar gray -->
+  <polygon points="170,130 200,130 185,160" fill="#858585"/>  <!-- Similar gray -->
+  
+  <!-- Slightly different whites -->
+  <text x="50" y="30" font-family="Arial" font-size="16" fill="#FFFFFF">WHITE</text>
+  <text x="150" y="30" font-family="Arial" font-size="16" fill="#FEFEFE">ALMOST</text>
+  <text x="220" y="30" font-family="Arial" font-size="16" fill="#FCFCFC">WHITE</text>
+  
+  <!-- Some reds with variations -->
+  <ellipse cx="230" cy="80" rx="20" ry="15" fill="#FF0000"/>
+  <ellipse cx="260" cy="80" rx="18" ry="12" fill="#FE0000"/>  <!-- Very similar red -->
+  <ellipse cx="230" cy="110" rx="15" ry="20" fill="#FF0101"/>  <!-- Very similar red -->
+  <ellipse cx="260" cy="110" rx="12" ry="18" fill="#FF0303"/>  <!-- Similar red -->
+  
+  <!-- Some yellows -->
+  <rect x="200" y="130" width="20" height="20" fill="#FFFF00"/>
+  <rect x="230" y="130" width="18" height="18" fill="#FEFE00"/>  <!-- Very similar yellow -->
+  <rect x="260" y="130" width="16" height="16" fill="#FFFF03"/>  <!-- Similar yellow -->
+</svg>
